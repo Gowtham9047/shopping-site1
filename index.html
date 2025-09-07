@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Shopping Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛍 Paramu Plaza</h1>
+  </header>
+
+  <div class="container">
+    <main id="products" aria-live="polite"></main>
+
+    <aside class="cart-panel">
+      <h2>🛒 Cart</h2>
+      <ul id="cart"></ul>
+      <p id="total">Total: $0</p>
+
+      <button id="checkoutBtn" class="primary">Checkout</button>
+
+      <form id="checkoutForm" class="hidden">
+        <h3>Checkout</h3>
+        <label>
+          Full name
+          <input id="fullname" required />
+        </label>
+        <label>
+          Email
+          <input id="email" type="email" required />
+        </label>
+        <label>
+          Address
+          <input id="address" required />
+          Mobile Number
+          <input id="Mobile Number" required />
+        </label>
+        <button type="submit" class="primary">Place Order</button>
+        <button type="button" id="cancelCheckout">Cancel</button>
+      </form>
+
+      <button id="clearCart" class="danger">Clear Cart</button>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+:root{ --accent:#4CAF50; --dark:#222; --muted:#666; }
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:var(--dark);display:flex;flex-direction:column;min-height:100vh}
+header{background:var(--accent);color:#fff;padding:1rem;text-align:center}
+.container{display:flex;gap:20px;padding:20px;align-items:flex-start}
+
+/* Products grid */
+main#products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;flex:1}
+
+/* Product card */
+.product{border:1px solid #ddd;padding:12px;border-radius:10px;text-align:center;background:#fff}
+.product img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.product h3{margin:8px 0 4px}
+.product p{margin:0 0 8px;color:var(--muted)}
+button{cursor:pointer;padding:8px 10px;border-radius:6px;border:0}
+button.small{padding:4px 8px;margin-left:6px}
+button.primary{background:var(--accent);color:#fff}
+button.danger{background:#ff4d4f;color:#fff}
+
+/* Cart panel */
+.cart-panel{width:320px;border:1px solid #ddd;padding:12px;border-radius:10px;background:#fafafa}
+#cart{list-style:none;padding:0;margin:0 0 12px}
+#cart li{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px dashed #eee}
+
+/* Checkout form */
+form.hidden{display:none}
+form label{display:flex;flex-direction:column;margin-bottom:8px}
+input{padding:8px;border-radius:6px;border:1px solid #ccc}
+
+/* Responsive */
+@media (max-width:900px){
+  .container{flex-direction:column}
+  .cart-panel{width:100%}
+}
